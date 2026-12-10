@@ -1,7 +1,7 @@
 ---
 title: "Manuel Morales"
 subtitle: "Profesor Titular<br>Universidad de Sevilla"
-image: leopardo.jpg
+image: Cadiz2.jpg
 image-width: 60em
 css: styles.css
 about: # https://quarto.org/docs/websites/website-about.html
