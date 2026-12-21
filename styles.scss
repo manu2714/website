@@ -31,3 +31,14 @@ $font-size-root: 17px;
   text-indent: -2em;
   margin-bottom: 0.8em;
 }
+
+.referencias ul {
+  list-style: none;
+  padding-left: 0;
+}
+.referencias li {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: 0.8em;
+  text-align: justify;
+}
