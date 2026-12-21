@@ -30,8 +30,7 @@ website:
         href: index.qmd
       - Docencia.qmd
       - href: investigacion.qmd
-      - href: Publicaciones.qmd
-      - text: Publicaciones
+      - href: publicaciones.qmd
 format:
   html:
     backgroundcolor: "#eaffe3"
