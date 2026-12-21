@@ -5,8 +5,6 @@ from: markdown+hard_line_breaks
 ---
 
 ::: referencias
-
-
 - Triguero-López, M.J., Moreno García, I., Morales Ortíz, M. (2026). Eating Disorder Risk and Social Anxiety Symptoms in Young Adults: Differential Associations of Perfectionism, Avoidance, and Desire for Control. *Nutrients, 18*, 3795.
 
 - Triguero-López, M.J., Moreno García, I., Morales Ortíz, M. (2026). The Role of Concern over Mistakes in the Association Between Social Anxiety and Disordered Eating Behaviours: A Structural Equation Modelling Study. *European Journal of Investigation in Health, Psychology and Education, 16*(10), 163. https://doi.org/10.3390/ejihpe16100163
@@ -45,9 +43,13 @@ from: markdown+hard_line_breaks
   Índice de impacto JCR: 2.89, Q2
   Índice de impacto SJR: 2.89, Q1 (Experimental and Cognitive Psychology)
 
+- Rodríguez, E. I., Arjona, A., Ruiz-Martínez, F. J., Morales-Ortíz, M., Barriga, C. I., Gómez-González, J. y Gómez-González, C. M. (2017). Working Memory Development in Attention Deficit Children and Adolescents. En José M. Delgado-García, Xiaochuan Pan, Raudel Sánchez-Campusano, Rubin Wang Eds. *Advances in Cognitive Neurodynamics (VI)* (pp. 279-286). Springer: Singapur. https://doi.org/10.1007/978-981-10-8854-4
+
 - Estrada, O., Barrios, R., Pérez-Córdoba, E., González, L. G., Álvarez, M. A. y Morales, M. (2013). Medida de Autocontrol motor en Tirados de Esgrima mediante el Tapping Test. *Revista de Psicología del Deporte, 22*(2), pp. 377 - 384.
   Índice de impacto JCR: 0.957, Q3
   Clasificación FECYT: C1 en el año 2018, primer año de publicación.
+
+- Estrada Contreras, O, Pérez Córdoba, E. y Morales-Ortíz, M. (2012). El estilo de respuestas psicofisiológicas ante el recuerdo de situaciones adversas en deportistas (estudio piloto). *L'arte del movimento*. (pp. 163 – 182).
 
 - Quintero-Gallego, E., Gómez-González, C. M., Márquez-Rivas, J. y Morales, M. (2011). Déficit en la Velocidad de Procesamiento vs. Déficit en la Precisión de Respuestas en Pacientes Pediátricos con Tumor Cerebeloso. *Neuroscience Letters, 11*(2), pp. 63 - 83.
   Índice de impacto JCR: 2.105, Q3
@@ -65,9 +67,15 @@ from: markdown+hard_line_breaks
   Índice de impacto JCR: 3,201, Q2
   Índice de impacto SJR: 1,65, Q1 (Neuropsychology)
 
+- Morales-Ortíz, M., Campo, P. (2007). Adapting Testing to different languages and cultures. En J. A. Jaworsky. *Advances in Sociology Research, Vol. 4*, (pp. 61-81).
+
+- Montero-Balosa, M. C., Morales-Ortíz, M, Bueno-Mariscal, G. y Martín-Cañete, R (2006). Estudio comparativo de tablas de riesgo cardiovascular. *Farmacéuticos de Atención Primaria, 4*(2), 43-50.
+
 - Campo, P. and Morales, M. (2004). Normative data and reliability for a Spanish version of the verbal selective reminding Test. *Archives of Clinical Neuropsychology, 19*(3), pp. 421 - 435. https://doi.org/10.1016/S0887-6177(03)00075-1
   Índice de impacto JCR: 1,437, Q2
   Índice de impacto SJR: 0,77, Q1 (Clinical Psychology)
+
+- Morales-Ortíz, M. (2004). Diseños observacionales y causalidad. *Metodología de las Ciencias del Comportamiento. ESPECIAL*, 431-436.
 
 - Campo, P., and Morales, M. y Martínez-Castillo (2003). Discrimination of normal from demented elderly on a Spanish version of the verbal selective reminding test. *Journal of Clinical and Experimental Neuropsychology, 25*(7), pp. 991 - 999.
   Índice de impacto JCR: 1.273, Q2
@@ -80,6 +88,8 @@ from: markdown+hard_line_breaks
 - Morales, M. (2001). The influence of graphic techniques in the evaluation of the effectiveness of treatment in time-series design. *Quality and Quantity, 35*(3), pp. 277 - 289.
   Índice de impacto JCR: 0.170, Q4
   Índice de impacto SJR: 0.68, Q2 (Social Sciences)
+
+- Cuéllar, M. J., Morales-Ortiz, M., Sánchez, E. y Sánchez, M. (2001). Construcción y validación de un instrumento para la evaluación de aspectos técnicos de danza. *Lecturas Educación Física y Deportes, 7*, 1-6. Disponible en https://www.efdeportes.com/efd34b/danza.htm
 
 - Campo, P., Morales, M. and Juan-Malpartida, M. (2000). Development of two spanish versions of the verbal selective reminding test. *Journal of Clinical and Experimental Neuropsychology, 22*(2), pp. 279 - 285.
   Índice de impacto JCR: 1.067, Q2
@@ -97,29 +107,25 @@ from: markdown+hard_line_breaks
   Índice de impacto JCR: Q3 (Psychology)
   Índice de impacto SJR: 0,21, Q3 (Psychology)
 
+- León-Carrión, J., Morales-Ortíz, M., García, D., García-Solís, D. y Morales-Domínguez, M. R. (2000). Discriminación entre ancianos dementes y no dementes con problemas de memoria. El cuestionario de problemas funcionales orgánicos de memoria (CUPOM). *Revista Española de Neuropsicología*, 2-3, 37-43.
+
+- Morales-Ortíz, M. (1997). The evaluation of treatment in neuropsychological rehabilitation programs. En J. León-Carrión (Ed.). *Neuropsychological Rehabilitation: Fundamentals, Innovations and Directions*. CRC Press. ISBN-13: 978-1574440393.
+
+- Morales-Ortíz, M. (1996). Variables que afectan a la inspección visual de las series de tiempo: Un estudio empírico. *Iberpsicología, 1*-1, 1-10.
+
 - Morales-Ortiz, M. (1995). Uses of qualitative/quantitative terms in social and educational research. *Quality and Quantity, 29*(1), pp. 39 - 53.
   Índice de impacto JCR: Q3 en 1997, primer año disponible
   Índice de impacto SJR: 0,21, Q2 en 1999, primer año disponible (Social Sciences)
-
-- León-Carrión, J., Morales, M, Forastero P, Domínguez-Morales MR, Murillo F, Jiménez-Baco R, Gordon P. (1991). The computerized Tower of Hanoi: a new form of administration and suggestions for interpretation. *Percept Mot Skills, 73*(1), 63(6). https://doi.org/10.2466/pms.1991.73.1.63. PMID: 1945722
-  Índice de impacto JCR: Q4 en 1997, primer año disponible
-  Índice de impacto SJR: Q4 en 1999, primer año disponible (Cognitive Psychology)
-
-- Morales-Ortíz, M. (2004). Diseños observacionales y causalidad. *Metodología de las Ciencias del Comportamiento. ESPECIAL*, 431-436.
-
-- Montero-Balosa, M. C., Morales-Ortíz, M, Bueno-Mariscal, G. y Martín-Cañete, R (2006). Estudio comparativo de tablas de riesgo cardiovascular. *Farmacéuticos de Atención Primaria, 4*(2), 43-50.
-
-- Cuéllar, M. J., Morales-Ortiz, M., Sánchez, E. y Sánchez, M. (2001). Construcción y validación de un instrumento para la evaluación de aspectos técnicos de danza. *Lecturas Educación Física y Deportes, 7*, 1-6. Disponible en https://www.efdeportes.com/efd34b/danza.htm
-
-- León-Carrión, J., Morales-Ortíz, M., García, D., García-Solís, D. y Morales-Domínguez, M. R. (2000). Discriminación entre ancianos dementes y no dementes con problemas de memoria. El cuestionario de problemas funcionales orgánicos de memoria (CUPOM). *Revista Española de Neuropsicología*, 2-3, 37-43.
-
-- Morales-Ortíz, M. (1996). Variables que afectan a la inspección visual de las series de tiempo: Un estudio empírico. *Iberpsicología, 1*-1, 1-10.
 
 - Morales-Ortíz, M. y Moreno, R. (1993). Problemas en el uso de los términos cualitativo/cuantitativo en la investigación educativa. *Investigación en la escuela*, 21, 39-50.
 
 - Moreno-Rodríguez, R., Martínez-Cervantes, R., Trigo-Sánchez, E. Pérez-Gil, J. A. y Morales, M. (1992). Uso de la noción de desligamiento funcional en la instrucción universitaria, *Revista de Enseñanza Universitaria*, 4, 131-151.
 
 - Buzón-Reyes, J. M., León-Carrión, J., Murillo-Cabezas, F., Forastero-Fernández, P., De-Serdio, L., Domínguez-Morales, M. R., Muñoz-Sánchez, M. A. y Morales-Ortíz, M. (1992). Déficit viso-constructivos y profundidad del coma. *Archivos de neurobiología, 55*(4), 156-161.
+
+- León-Carrión, J., Morales, M, Forastero P, Domínguez-Morales MR, Murillo F, Jiménez-Baco R, Gordon P. (1991). The computerized Tower of Hanoi: a new form of administration and suggestions for interpretation. *Percept Mot Skills, 73*(1), 63(6). https://doi.org/10.2466/pms.1991.73.1.63. PMID: 1945722
+  Índice de impacto JCR: Q4 en 1997, primer año disponible
+  Índice de impacto SJR: Q4 en 1999, primer año disponible (Cognitive Psychology)
 
 - Morales-Ortíz, M. (1991). Factores que influyen en la inspección visual en los diseños de series de tiempo. *Revista Española de Terapia del Comportamiento, 9*(2), 146-166.
 
@@ -128,14 +134,4 @@ from: markdown+hard_line_breaks
 - Morales-Ortiz, M, Moreno-Rodríguez, R. y López-Ruiz, J, (1990). Análisis cuantitativo y cualitativo en la investigación clínica (I): Estudio de un problema conceptual. *Revista de Psiquiatría, Psicología y Psicosomática*, 11, 11-18.
 
 - Moreno Rodríguez, R., Fernández, C., Morales-Ortiz, M., Perona, S., Ramos, M. (1984). Fondo de revistas de psicología y ciencias afines en Sevilla. *Apuntes en Psicología*, 6, 25-27.
-
-- Rodríguez, E. I., Arjona, A., Ruiz-Martínez, F. J., Morales-Ortíz, M., Barriga, C. I., Gómez-González, J. y Gómez-González, C. M. (2017). Working Memory Development in Attention Deficit Children and Adolescents. En José M. Delgado-García, Xiaochuan Pan, Raudel Sánchez-Campusano, Rubin Wang Eds. *Advances in Cognitive Neurodynamics (VI)* (pp. 279-286). Springer: Singapur. https://doi.org/10.1007/978-981-10-8854-4
-
-- Estrada Contreras, O, Pérez Córdoba, E. y Morales-Ortíz, M. (2012). El estilo de respuestas psicofisiológicas ante el recuerdo de situaciones adversas en deportistas (estudio piloto). *L'arte del movimento*. (pp. 163 – 182).
-
-- Morales-Ortíz, M., Campo, P. (2007). Adapting Testing to different languages and cultures. En J. A. Jaworsky. *Advances in Sociology Research, Vol. 4*, (pp. 61-81).
-
-- Morales-Ortíz, M. (1997). The evaluation of treatment in neuropsychological rehabilitation programs. En J. León-Carrión (Ed.). *Neuropsychological Rehabilitation: Fundamentals, Innovations and Directions*. CRC Press. ISBN-13: 978-1574440393.
-
-
 :::
